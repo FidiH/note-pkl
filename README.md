@@ -40,5 +40,12 @@
 | 16 September      | -            | *Tidak ada kegiatan / Libur*                                                               | -                             |       |
 | 17 September      | Teknisi      | Relokasi dan konfigurasi ulang posisi router kelas                                         | 09:00 - 14:00                 |       |
 | 18 - 19 September | -            | *Tidak ada kegiatan / Libur*                                                               | -                             |       |
-| 22 September      | Teknisi      | bantu pasang app untuk exam/tka di lab                                                     | 09:00 - 13:00                             |       |
-| 24 September      | Teknisi      | pasang router mikrotik di bang mini                                                        | 10:00 - 11:00                 |       |
+| 22 September      | Teknisi      | Instalasi aplikasi ujian (*exam*/TKA) di laboratorium                                      | 09:00 - 13:00                 |       |
+| 24 September      | Teknisi      | Pemasangan dan instalasi router MikroTik di Bank Mini                                      | 10:00 - 11:00                 |       |
+| 09 Oktober        | Teknisi      | Pemasangan unit kipas angin                                                                | 13:00 - 15:00                 |       |
+| 24 Oktober        | Teknisi      | Pengecekan dan perbaikan PC untuk persiapan TKA                                            | 08:00 - 14:00                 |       |
+| 04 - 06 November  | Teknisi      | Pembersihan fisik PC dan penggantian komponen PC yang bermasalah                           | 09:00 - 13:00                 |       |
+| 07 November       | Teknisi      | Instalasi ulang sistem operasi Windows                                                     | 09:00 - 12:00                 |       |
+| 17 November       | Teknisi      | Perbaikan kipas angin (penggantian kapasitor)                                              | 13:00 - 15:00                 |       |
+| 20 November       | Teknisi      | Relokasi perangkat CCTV dari area luar ke dalam ruang laboratorium                         | 13:00 - 15:00                 |       |
+| 22 November       | Teknisi      | Pembersihan sarana prasarana (sarpras), serta pembongkaran dan pemasangan kembali rak *switch* | 13:00 - 17:00                 |       |
